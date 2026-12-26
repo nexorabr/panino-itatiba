@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Panino Padaria e Eventos · Itatiba</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--c:#1d1e20;--k:#d8d4cc;--v:#b3202c;--w:#4a0f16;--m:#f5f0e8;--s:0 6px 0 var(--c)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 Archivo,sans-serif;color:var(--c);background:var(--m);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Old Standard TT',serif;line-height:1.02;font-weight:700}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.sec{padding:72px 0}
+.tag{font:800 12px/1 Archivo;letter-spacing:.16em;text-transform:uppercase;color:var(--v);margin-bottom:14px}
+.dark .tag,.red .tag{color:var(--k)}
+h2{font-size:clamp(34px,6vw,60px);margin-bottom:34px}
+.btn{display:inline-block;background:var(--v);color:#fff;font:800 16px/1 Archivo;padding:18px 26px;text-decoration:none;border:2px solid var(--c);box-shadow:4px 4px 0 var(--c)}
+.btn.l{background:var(--m);color:var(--c)}
+.pic{aspect-ratio:var(--r,4/5);overflow:hidden;background:var(--k)}
+.pic img{width:100%;height:100%;object-fit:cover}
+/* topo */
+.top{background:var(--c);color:var(--m);overflow:hidden}
+.top .g{display:grid;grid-template-columns:minmax(0,1fr);}
+.top .pic{--r:4/4.2;order:-1}
+.top .tx{padding:34px 22px 56px}
+.top h1{font-size:clamp(54px,15vw,120px);letter-spacing:.01em;text-transform:uppercase}
+.top h1 small{display:block;font:800 13px/1 Archivo;letter-spacing:.2em;color:var(--k);margin-bottom:16px}
+.top p{max-width:34ch;margin:20px 0 28px;color:var(--k);font-size:19px}
+.top .bt{display:flex;flex-wrap:wrap;gap:14px}
+.top .btn.l{background:transparent;color:var(--m);border-color:var(--m);box-shadow:4px 4px 0 var(--v)}
+.faixa{background:var(--v);color:#fff;text-align:center;padding:18px 22px;font:800 15px/1.3 Archivo;letter-spacing:.08em;text-transform:uppercase}
+.faixa b{font:700 30px 'Old Standard TT';letter-spacing:0;vertical-align:-3px;margin-right:6px}
+/* vitrine */
+.vit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{background:#fff;border:2px solid var(--c);box-shadow:var(--s);display:flex;flex-direction:column;min-width:0}
+.card .pic{--r:4/5;border-bottom:2px solid var(--c)}
+.card div.t{padding:18px 18px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:clamp(19px,5.2vw,26px);overflow-wrap:anywhere}
+.card p{font-size:15px}
+.card .btn{margin-top:auto;text-align:center;padding:14px 12px;font-size:14px}
+/* casa */
+.red{background:var(--v);color:#fff}
+.casa .g{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+.casa .pic{--r:4/5;border:2px solid var(--c);box-shadow:8px 8px 0 var(--c)}
+.casa p{font-size:19px;max-width:44ch}
+.casa .end{margin-top:22px;border-top:2px solid rgba(255,255,255,.5);padding-top:18px;font-weight:700}
+.frase{background:var(--c);color:var(--m);padding:84px 0}
+.frase p{font:400 clamp(30px,6vw,64px)/1.12 'Old Standard TT',serif;max-width:20ch}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.gal .pic{--r:1/1}.gal .pic.a{--r:4/5}.gal .pic.b{--r:5/4;grid-column:1/-1}
+/* depoimentos */
+.dark{background:var(--w);color:var(--m)}
+.dep{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+.dep blockquote{background:var(--m);color:var(--c);padding:28px 24px;border:2px solid var(--c);box-shadow:6px 6px 0 var(--v)}
+.dep blockquote p{font:400 19px/1.5 'Old Standard TT',serif}
+.dep cite{display:block;margin-top:16px;font:800 13px Archivo;letter-spacing:.08em;text-transform:uppercase;color:var(--v);font-style:normal}
+/* pedido */
+form[data-pedido]{background:#fff;border:2px solid var(--c);box-shadow:var(--s);padding:28px 22px;max-width:720px}
+fieldset{border:0;padding:0;margin-bottom:18px}legend{font:700 26px 'Old Standard TT';margin-bottom:14px}
+fieldset label{display:block;border:2px solid var(--c);padding:14px 16px;margin-bottom:10px;font-weight:700;cursor:pointer}
+fieldset label:has(input[type=checkbox]:checked){background:var(--c);color:var(--m)}
+fieldset label:has(:focus-visible){outline:3px solid var(--v);outline-offset:2px}
+fieldset input{margin-right:10px;accent-color:var(--v)}
+form>label{display:block;font-weight:700;margin-bottom:8px}
+form input[type=text]{width:100%;font:inherit;padding:14px;border:2px solid var(--c);background:var(--m);margin-bottom:18px}
+[data-msg]{background:var(--k);padding:14px 16px;margin-bottom:18px;font-size:15px}
+/* duvidas */
+details{border-top:2px solid var(--c);padding:20px 0}details:last-of-type{border-bottom:2px solid var(--c)}
+summary{font:700 22px 'Old Standard TT';cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font:800 26px Archivo;color:var(--v)}details[open] summary::after{content:"−"}
+details p{margin-top:12px;max-width:60ch}
+/* horario */
+.hor .g{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.hor table{width:100%;border-collapse:collapse;font-size:18px}
+.hor td{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.35)}.hor td+td{text-align:right;font-weight:700}
+.hor h3{font-size:30px;margin-bottom:14px}
+footer{background:var(--c);color:var(--k);padding:34px 22px 110px;text-align:center;font-size:14px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s;text-align:center}
+.fixo.on{transform:none}
+@media(min-width:820px){
+ .sec{padding:110px 0}
+ .top .g{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:760px;align-items:stretch}.top h1{font-size:clamp(70px,8vw,120px)}
+ .top .pic{order:2;aspect-ratio:auto;height:100%}
+ .top .tx{align-self:center;padding:60px 22px 60px max(22px,calc((100vw - 1180px)/2 + 22px))}
+ .vit{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .casa .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:64px}
+ .gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .pic.b{grid-column:span 2}
+ .dep{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hor .g{grid-template-columns:1fr 1fr}
+ .fixo{display:none}
+}
+</style></head><body>
+<header class="top"><div class="g">
+ <div class="pic" data-abre="0"><img src="img/bolo-a.jpg" alt="Bolo de chocolate com morangos sobre prato de vidro" width="900" height="1200" style="object-position:50% 40%"></div>
+ <div class="tx"><h1 data-abre="1"><small>Padaria e Eventos · Itatiba</small>Panino</h1>
+ <p data-abre="2">Café, lanche e bolo na R. Santo Antônio. Escolha o que quer e peça pelo WhatsApp.</p>
+ <div class="bt" data-abre="3"><a data-btn class="btn" href="#pedido">Monte seu pedido</a><a data-btn class="btn l" href="#vitrine">Ver a vitrine</a></div></div>
+</div></header>
+<div class="faixa"><b>4,4</b> nota no Google · 918 avaliações</div>
+
+<section class="sec" id="vitrine"><div class="wrap">
+ <p class="tag">Da vitrine</p><h2>O que tem na casa</h2>
+ <div class="vit">
+  <article class="card"><div class="pic"><img src="img/bolo-a.jpg" alt="Bolo de chocolate com morangos" loading="lazy" width="900" height="1200"></div><div class="t"><h3>Bolo de chocolate com morangos</h3><p>Bolo redondo coberto de granulado, com morangos inteiros sobre rosetas de creme.</p><a data-btn class="btn" href="WA_BOLO" target="_blank" rel="noopener">Pedir este</a></div></article>
+  <article class="card"><div class="pic"><img src="img/gran-a.jpg" alt="Bolo coberto de granulado com rosetas e morangos" loading="lazy" width="900" height="1200"></div><div class="t"><h3>Bolo de granulado</h3><p>Coberto de granulado de chocolate, com rosetas de creme e uma fruta vermelha em cada uma.</p><a data-btn class="btn" href="WA_GRAN" target="_blank" rel="noopener">Pedir este</a></div></article>
+  <article class="card"><div class="pic"><img src="img/cafe-flow.jpg" alt="Xícara de cappuccino com espuma" loading="lazy" width="900" height="900" style="object-position:40% 50%"></div><div class="t"><h3>Cappuccino</h3><p>Servido em xícara com pires, com bastante espuma por cima.</p><a data-btn class="btn" href="WA_CAFE" target="_blank" rel="noopener">Pedir este</a></div></article>
+  <article class="card"><div class="pic"><img src="img/sand-a.jpg" alt="Sanduíche aberto ao meio com suco" loading="lazy" width="900" height="1000"></div><div class="t"><h3>Sanduíche com suco</h3><p>Sanduíche aberto ao meio, com queijo e folhas, servido com um suco.</p><a data-btn class="btn" href="WA_SAND" target="_blank" rel="noopener">Pedir este</a></div></article>
+ </div>
+</div></section>
+
+<section class="sec red casa"><div class="wrap"><div class="g">
+ <div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da Panino com o letreiro" loading="lazy" width="900" height="1100"></div></div>
+ <div><p class="tag">A casa</p><h2>No Jardim México, com o nome na fachada</h2>
+ <p>A Panino fica na R. Santo Antônio, 1060, em Itatiba. É padaria e também espaço de eventos.</p>
+ <p class="end">R. Santo Antônio, 1060 · Jardim México · Itatiba/SP<br>Abre às 6h todos os dias</p></div>
+</div></div></section>
+
+<section class="frase"><div class="wrap"><p data-palavras>Bolo na vitrine, café na xícara e lanche na mesa.</p></div></section>
+
+<section class="sec"><div class="wrap"><p class="tag">De perto</p><h2>Um pedaço de cada um</h2>
+ <div class="gal">
+  <div class="pic a"><img src="img/bolo-b.jpg" alt="Morangos sobre rosetas de creme de chocolate" loading="lazy" width="900" height="900"></div>
+  <div class="pic a"><img src="img/gran-b.jpg" alt="Rosetas de creme sobre granulado" loading="lazy" width="900" height="900"></div>
+  <div class="pic b"><img src="img/sand-b.jpg" alt="Sanduíche aberto ao meio" loading="lazy" width="1000" height="600" style="object-position:50% 50%"></div>
+  <div class="pic"><img src="img/cafe-b.jpg" alt="Espuma do cappuccino" loading="lazy" width="900" height="900"></div>
+  <div class="pic"><img src="img/cafe-a.jpg" alt="Xícara de café com pires" loading="lazy" width="900" height="900"></div>
+ </div></div></section>
+
+<section class="sec dark"><div class="wrap"><p class="tag">No Google</p><h2>Quem deu 5 estrelas</h2>
+ <div class="dep">
+  <blockquote><p>“Tudo perfeito!!! O ambiente ficou maravilhoso, os lanches bem recheados, lanche feito com hambúrguer artesanal vale a pena comer. O café da manhã maravilhoso o requeijão na chapa é o queridinho da minha filha! A caixa da tarde super atenciosa e simpática.”</p><cite>Bruna L. · 5 estrelas no Google</cite></blockquote>
+  <blockquote><p>“Com a renovação o local ficou maravilhoso! Atendimento excelente com colaboradores maravilhosos! Sempre que vou lá (Apesar de já ter os meus lanches preferidos), da vontade de provar todo o cardápio ! Tudo é muito bem feito e com muito carinho !”</p><cite>Renan L. · 5 estrelas no Google</cite></blockquote>
+ </div></div></section>
+
+<section class="sec" id="pedido"><div class="wrap"><p class="tag">Pelo WhatsApp</p><h2>Monte o seu pedido</h2>
+<form data-pedido="5511942119298" data-oi="Oi, Panino! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+ <fieldset><legend>O que vai hoje?</legend>
+  <label><input type="checkbox" value="bolo de chocolate com morangos" checked>Bolo de chocolate com morangos</label>
+  <label><input type="checkbox" value="bolo de granulado">Bolo de granulado</label>
+  <label><input type="checkbox" value="cappuccino">Cappuccino</label>
+  <label><input type="checkbox" value="sanduíche com suco">Sanduíche com suco</label>
+ </fieldset>
+ <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+ <p data-msg aria-live="polite">Oi, Panino! Vim pelo site e quero fazer um pedido.</p>
+ <a data-btn data-envia class="btn" href="https://wa.me/5511942119298" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+</form></div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap" style="max-width:820px"><p class="tag">Dúvidas</p><h2>Antes de pedir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque o que quer no “Monte o seu pedido” e toque em enviar. A conversa abre no WhatsApp da Panino com a mensagem pronta.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa pelo WhatsApp.</p></details>
+ <details><summary>Que horas abre?</summary><p>De segunda a sábado das 6h às 20h30, e domingo das 6h às 13h30.</p></details>
+ <details><summary>Onde fica?</summary><p>R. Santo Antônio, 1060, Jardim México, Itatiba/SP.</p></details>
+ <details><summary>Tem entrega ou encomenda?</summary><p>Pergunte no WhatsApp.</p></details>
+</div></section>
+
+<section class="sec dark hor" style="padding-bottom:72px"><div class="wrap"><div class="g">
+ <div><p class="tag">Horário</p><h2>Abre cedo, todo dia</h2>
+ <table><tr><td>Segunda a sábado</td><td>6h às 20h30</td></tr><tr><td>Domingo</td><td>6h às 13h30</td></tr></table></div>
+ <div><h3>Onde estamos</h3><p>R. Santo Antônio, 1060<br>Jardim México · Itatiba/SP · 13253-400</p><p style="margin-top:22px"><a data-btn class="btn l" href="https://wa.me/5511942119298" target="_blank" rel="noopener">Chamar no WhatsApp</a></p></div>
+</div></div></section>
+<footer>Panino Padaria e Eventos · Itatiba/SP</footer>
+<a data-btn class="btn fixo" href="#pedido">Monte seu pedido</a>
+<script src="kit.js" defer></script>
+<script>
+(function(){var f=document.querySelector('.fixo');function u(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',u,{passive:true});u();
+var m={WA_BOLO:'bolo de chocolate com morangos',WA_GRAN:'bolo de granulado',WA_CAFE:'cappuccino',WA_SAND:'sanduíche com suco'};
+document.querySelectorAll('a.btn[href^=WA_]').forEach(function(a){var k=a.getAttribute('href');a.href='https://wa.me/5511942119298?text='+encodeURIComponent('Oi, Panino! Vim pelo site e quero pedir: '+m[k]+'. O que tem hoje e qual o valor?')})})();
+</script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
